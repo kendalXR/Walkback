@@ -98,7 +98,7 @@ People at the venue: on 15 Nov about ten visitors at the Santa Cruz event asked 
 
 ## The web page
 
-https://kendal-dev.github.io/Walkback/
+https://kendalxr.github.io/Walkback/
 
 `walkback-web/web/` is a static page for the jury and anyone without a headset: it opens in a phone or laptop browser and loads nothing from third parties (three.js and the fonts are copied in `vendor/`), so a local copy of the folder also works offline.
 
